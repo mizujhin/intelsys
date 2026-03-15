@@ -1,0 +1,16 @@
+import pandas as pd
+import os
+
+def load_dataset():
+    
+    path = "data/fake_or_real_news.csv"
+    
+    if os.path.exists(path):
+        df = pd.read_csv(path)
+        print("Dataset loaded successfully")
+        print(df.head())
+    else:
+        print("Dataset not found. Please download from Kaggle.")
+
+if _name_ == "_main_":
+    load_dataset()
